@@ -1,9 +1,9 @@
 // Stickbeat: enlaces de tienda y aparición suave.
-// Cuando la app esté publicada, pega aquí los enlaces de las tiendas.
+// Enlaces de las tiendas (publicada en App Store y Google Play, 8 dic 2026).
 (function () {
   var URLS = {
-    ios: '',      // https://apps.apple.com/app/id0000000000
-    android: ''   // https://play.google.com/store/apps/details?id=com.luiscaballero.stickbeat
+    ios: 'https://apps.apple.com/app/id6839690940',
+    android: 'https://play.google.com/store/apps/details?id=com.luiscaballero.stickbeat'
   };
 
   var ua = navigator.userAgent || '';
